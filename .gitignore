@@ -1,0 +1,10 @@
+# Veri setlerini yok say
+*.csv
+*.xlsx
+
+# Model dosyalarını yok say
+*.keras
+*.pkl
+
+# VS Code ayarları
+.vscode/
